@@ -1,6 +1,6 @@
 # Market & Macro Data Lakehouse
 
-Local-first data engineering project modeling US equities/crypto bars (Alpaca) and archival macroeconomic vintages (FRED/ALFRED) with DuckDB, dbt, and Airflow—mirroring S3/Snowflake semantics at $0/month.
+Local-first data engineering project modeling US equities/crypto bars (Alpaca) and archival macroeconomic vintages (FRED/ALFRED) with DuckDB, dbt, and Airflow—mirroring S3/Snowflake semantics.
 
 ## Architecture
 - **Ingestion:** Python + contract checks + lineage metadata
