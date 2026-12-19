@@ -1,0 +1,14 @@
+{
+  "dataset": "contracts",
+  "version": "1.0.0",
+  "fields": {
+    "symbol": { "type": "string", "required": true },
+    "timestamp_utc": { "type": "timestamp_tz", "required": true },
+    "open": { "type": "float64", "required": true },
+    "high": { "type": "float64", "required": true },
+    "low": { "type": "float64", "required": true },
+    "close": { "type": "float64", "required": true },
+    "volume": { "type": "int64", "required": true },
+    "vwap": { "type": "float64", "required": false }
+  }
+}
