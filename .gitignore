@@ -1,0 +1,11 @@
+.env
+*.duckdb
+*.duckdb.wal
+lake/bronze/*
+lake/silver/*
+!lake/bronze/.gitkeep
+!lake/silver/.gitkeep
+dbt_project/target/
+dbt_project/dbt_packages/
+__pycache__/
+.pytest_cache/
