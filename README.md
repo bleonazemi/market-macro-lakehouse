@@ -9,6 +9,6 @@ Local-first data engineering project modeling US equities/crypto bars (Alpaca) a
 - **Orchestration & CI:** Airflow via Docker Compose + GitHub Actions
 
 ## Key Engineering Decisions
-1. **Point-in-time correctness:** TBD
-2. **Idempotency & backfills:** TBD
-3. **Schema drift policy:** TBD
+1. **Point-in-time correctness:** 
+2. **Idempotency & backfills:** 
+3. **Schema drift policy:** 
