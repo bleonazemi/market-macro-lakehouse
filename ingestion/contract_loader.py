@@ -13,7 +13,7 @@ def _resolve_contract_path(name: str, contracts_dir: Path) -> Path:
     return contracts_dir / filename
  
 
-def load_contracts(name: str, contracts_dir: Path = CONTRACTS_DIR) -> dict[str, Any]:
+def load_contract(name: str, contracts_dir: Path = CONTRACTS_DIR) -> dict[str, Any]:
     path = _resolve_contract_path(name, contracts_dir)
     if not path.exists():
         raise FileNotFoundError(f"Contract not found: {path}")
